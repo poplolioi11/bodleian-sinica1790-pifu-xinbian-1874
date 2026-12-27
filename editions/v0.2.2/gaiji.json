@@ -1,0 +1,2042 @@
+{
+  "representation": "Stable ⟦ID⟧ tokens retain unresolved source glyphs; candidates are not adopted. No source images.",
+  "records": [
+    {
+      "id": "f005-L-c04-gaiji-12",
+      "stable_glyph_id": "g-f005L-c04-out",
+      "unit_id": "f005-L-c04",
+      "page_id": "f005-L",
+      "start": 12,
+      "end": 29,
+      "surface": "⟦g-f005L-c04-out⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "噠"
+      ],
+      "reason": "原像素合筆，NEAREST不增加細節",
+      "status": "reading-unresolved",
+      "source_face_sha256": "89b4f77309d41f0a797c46fefea9ba3c554232d79d65d31a7ed254caf5dae2d6",
+      "bbox": [
+        175,
+        255,
+        209,
+        767
+      ]
+    },
+    {
+      "id": "f006-R-c05-gaiji-9",
+      "stable_glyph_id": "g-f006R-c05-09",
+      "unit_id": "f006-R-c05",
+      "page_id": "f006-R",
+      "start": 9,
+      "end": 25,
+      "surface": "⟦g-f006R-c05-09⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "⻌"
+      ],
+      "reason": "原圖低解析未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "236a34a8b0f9ad0e182d68a83c9a0088492a127670a33e9fc8ccb81dd5f69038",
+      "bbox": [
+        236,
+        247,
+        270,
+        767
+      ]
+    },
+    {
+      "id": "f006-L-c06-gaiji-19",
+      "stable_glyph_id": "g-f006L-c06-out",
+      "unit_id": "f006-L-c06",
+      "page_id": "f006-L",
+      "start": 19,
+      "end": 36,
+      "surface": "⟦g-f006L-c06-out⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "噠"
+      ],
+      "reason": "原像素未定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "397a6501bf5a8b1423f3dcbf15c79b1f1cf1f6d5fff8025324e2ae5c74a311e6",
+      "bbox": [
+        176,
+        247,
+        210,
+        767
+      ]
+    },
+    {
+      "id": "f007-L-c03-gaiji-17",
+      "stable_glyph_id": "g-adj-f007L-c03",
+      "unit_id": "f007-L-c03",
+      "page_id": "f007-L",
+      "start": 17,
+      "end": 34,
+      "surface": "⟦g-adj-f007L-c03⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "覈",
+        "疑"
+      ],
+      "reason": "NEAREST放大不新增來源細筆，未依文意定字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "b0cc28e0c251e5237c1ddecd1623501d8999ea66418ffed6c38be7cb536277b5",
+      "bbox": [
+        284,
+        247,
+        318,
+        767
+      ]
+    },
+    {
+      "id": "f007-L-c09-gaiji-16",
+      "stable_glyph_id": "g-adj-f007L-kuan",
+      "unit_id": "f007-L-c09",
+      "page_id": "f007-L",
+      "start": 16,
+      "end": 34,
+      "surface": "⟦g-adj-f007L-kuan⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "欵",
+        "款"
+      ],
+      "reason": "原字選碼未唯一確定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "b0cc28e0c251e5237c1ddecd1623501d8999ea66418ffed6c38be7cb536277b5",
+      "bbox": [
+        68,
+        247,
+        102,
+        767
+      ]
+    },
+    {
+      "id": "f010-R-c08-gaiji-26",
+      "stable_glyph_id": "g-f010R-c08-last",
+      "unit_id": "f010-R-c08",
+      "page_id": "f010-R",
+      "start": 26,
+      "end": 44,
+      "surface": "⟦g-f010R-c08-last⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "嘘",
+        "嚧"
+      ],
+      "reason": "低解析筆畫未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "fddeec79e569a123a5d4cc1641e0ccf347730a417ef638627c97df42bb0a86dd",
+      "bbox": [
+        128,
+        247,
+        162,
+        767
+      ]
+    },
+    {
+      "id": "f010-L-c02-gaiji-26",
+      "stable_glyph_id": "g-adj-f010L-fiber",
+      "unit_id": "f010-L-c02",
+      "page_id": "f010-L",
+      "start": 26,
+      "end": 45,
+      "surface": "⟦g-adj-f010L-fiber⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "纖",
+        "繊"
+      ],
+      "reason": "原字選碼不唯一",
+      "status": "reading-unresolved",
+      "source_face_sha256": "aaca9a4ed6124a1c40a0fb34a0316f8426a77fc7c123f19c4c66119081d6d908",
+      "bbox": [
+        326,
+        247,
+        360,
+        767
+      ]
+    },
+    {
+      "id": "f010-L-c09-gaiji-13",
+      "stable_glyph_id": "g-f010L-c09-a",
+      "unit_id": "f010-L-c09",
+      "page_id": "f010-L",
+      "start": 13,
+      "end": 28,
+      "surface": "⟦g-f010L-c09-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鉼",
+        "鋼"
+      ],
+      "reason": "低解析筆畫合併",
+      "status": "reading-unresolved",
+      "source_face_sha256": "aaca9a4ed6124a1c40a0fb34a0316f8426a77fc7c123f19c4c66119081d6d908",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f010-L-c03-note-gaiji-5",
+      "stable_glyph_id": "g-adj-f010L-wine",
+      "unit_id": "f010-L-c03-note",
+      "page_id": "f010-L",
+      "start": 5,
+      "end": 23,
+      "surface": "⟦g-adj-f010L-wine⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "小字細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "aaca9a4ed6124a1c40a0fb34a0316f8426a77fc7c123f19c4c66119081d6d908",
+      "bbox": [
+        278,
+        580,
+        320,
+        659
+      ]
+    },
+    {
+      "id": "f011-R-fig1-gaiji-0",
+      "stable_glyph_id": "g-adj-f011R-ref",
+      "unit_id": "f011-R-fig1",
+      "page_id": "f011-R",
+      "start": 0,
+      "end": 17,
+      "surface": "⟦g-adj-f011R-ref⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "圖",
+        "同"
+      ],
+      "reason": "同像素NEAREST4仍不能唯一讀定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f53848a60ad5e970d0f495a42f990fc166b845ef8ef091bd74e42a5a41147052",
+      "bbox": [
+        349,
+        295,
+        379,
+        355
+      ]
+    },
+    {
+      "id": "f011-L-c09-gaiji-5",
+      "stable_glyph_id": "g-f011L-c09-a",
+      "unit_id": "f011-L-c09",
+      "page_id": "f011-L",
+      "start": 5,
+      "end": 20,
+      "surface": "⟦g-f011L-c09-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鉼",
+        "鋼"
+      ],
+      "reason": "低解析未解；與f010-L同類字形",
+      "status": "reading-unresolved",
+      "source_face_sha256": "7cf17b59367c341ecfa8cfe6eaa6aebe407051d3d55105eaf3ba1aa45a43b692",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f013-R-c03-note-gaiji-3",
+      "stable_glyph_id": "g-f013R-n01-last",
+      "unit_id": "f013-R-c03-note",
+      "page_id": "f013-R",
+      "start": 3,
+      "end": 21,
+      "surface": "⟦g-f013R-n01-last⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "墟",
+        "壚"
+      ],
+      "reason": "小字低解析未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "c11f7735d3bda7b34b859d4466421e281622dba8f88e678e43862b78acc0f19d",
+      "bbox": [
+        345,
+        635,
+        379,
+        757
+      ]
+    },
+    {
+      "id": "f014-R-c02-gaiji-0",
+      "stable_glyph_id": "g-f014R-c02-a",
+      "unit_id": "f014-R-c02",
+      "page_id": "f014-R",
+      "start": 0,
+      "end": 15,
+      "surface": "⟦g-f014R-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "噠",
+        "膿"
+      ],
+      "reason": "低解析未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "2724c7ada5baa3c46323ed8a10b96bb3c3e30d7063092809d5cd0ce60d9d81d5",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f014-R-c05-gaiji-7",
+      "stable_glyph_id": "g-f014R-c05-a",
+      "unit_id": "f014-R-c05",
+      "page_id": "f014-R",
+      "start": 7,
+      "end": 22,
+      "surface": "⟦g-f014R-c05-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "噠"
+      ],
+      "reason": "低解析未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "2724c7ada5baa3c46323ed8a10b96bb3c3e30d7063092809d5cd0ce60d9d81d5",
+      "bbox": [
+        236,
+        247,
+        270,
+        767
+      ]
+    },
+    {
+      "id": "f014-R-c10-gaiji-21",
+      "stable_glyph_id": "g-f014R-c10-water",
+      "unit_id": "f014-R-c10",
+      "page_id": "f014-R",
+      "start": 21,
+      "end": 40,
+      "surface": "⟦g-f014R-c10-water⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "螆"
+      ],
+      "reason": "此字筆畫細密，留形不依現代名詞替換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "2724c7ada5baa3c46323ed8a10b96bb3c3e30d7063092809d5cd0ce60d9d81d5",
+      "bbox": [
+        56,
+        247,
+        90,
+        767
+      ]
+    },
+    {
+      "id": "f014-L-c01-gaiji-19",
+      "stable_glyph_id": "g-f014L-c01-water",
+      "unit_id": "f014-L-c01",
+      "page_id": "f014-L",
+      "start": 19,
+      "end": 38,
+      "surface": "⟦g-f014L-c01-water⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "螆"
+      ],
+      "reason": "低解析細密字形；與f014-R末欄相同類字形",
+      "status": "reading-unresolved",
+      "source_face_sha256": "4de5986cb1eb8ca816a6682cb6750b4259fcd9a3f47450abdffa25032767a704",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f014-L-c07-gaiji-17",
+      "stable_glyph_id": "g-f014L-c07-drug",
+      "unit_id": "f014-L-c07",
+      "page_id": "f014-L",
+      "start": 17,
+      "end": 35,
+      "surface": "⟦g-f014L-c07-drug⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鉅",
+        "鋅"
+      ],
+      "reason": "可見形狀未解，不用現代藥名推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "4de5986cb1eb8ca816a6682cb6750b4259fcd9a3f47450abdffa25032767a704",
+      "bbox": [
+        146,
+        247,
+        180,
+        767
+      ]
+    },
+    {
+      "id": "f016-L-c07-gaiji-7",
+      "stable_glyph_id": "g-f016L-c07-a",
+      "unit_id": "f016-L-c07",
+      "page_id": "f016-L",
+      "start": 7,
+      "end": 22,
+      "surface": "⟦g-f016L-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f0d96a1e76635627b161a0eaebe6e3994c0ab173d575708e793efbb2d13264eb",
+      "bbox": [
+        146,
+        247,
+        180,
+        767
+      ]
+    },
+    {
+      "id": "f017-L-c03-note2-gaiji-3",
+      "stable_glyph_id": "g-f017L-n03-a",
+      "unit_id": "f017-L-c03-note2",
+      "page_id": "f017-L",
+      "start": 3,
+      "end": 18,
+      "surface": "⟦g-f017L-n03-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "倚"
+      ],
+      "reason": "小字未能定字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "5ba164e87c444f4671e43121910b78a483695c3aefce5817151f8cbd4b5e4a84",
+      "bbox": [
+        309,
+        606,
+        346,
+        761
+      ]
+    },
+    {
+      "id": "f018-R-c06-gaiji-25",
+      "stable_glyph_id": "g-f018R-c06-water",
+      "unit_id": "f018-R-c06",
+      "page_id": "f018-R",
+      "start": 25,
+      "end": 44,
+      "surface": "⟦g-f018R-c06-water⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "螆"
+      ],
+      "reason": "字形細密不定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "ea254950a6e43f860ecc67575a384521622a9e315863348923341cb354624610",
+      "bbox": [
+        200,
+        247,
+        234,
+        767
+      ]
+    },
+    {
+      "id": "f018-R-c07-gaiji-24",
+      "stable_glyph_id": "g-f018R-c07-water",
+      "unit_id": "f018-R-c07",
+      "page_id": "f018-R",
+      "start": 24,
+      "end": 43,
+      "surface": "⟦g-f018R-c07-water⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "螆"
+      ],
+      "reason": "字形細密不定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "ea254950a6e43f860ecc67575a384521622a9e315863348923341cb354624610",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f018-L-c07-gaiji-8",
+      "stable_glyph_id": "g-f018L-c07-a",
+      "unit_id": "f018-L-c07",
+      "page_id": "f018-L",
+      "start": 8,
+      "end": 23,
+      "surface": "⟦g-f018L-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋰",
+        "鋥"
+      ],
+      "reason": "藥名只依形狀，未定字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "81b75a52c680bb2f614e580a6a229d165727bc543144a757640ddad7dd6ce1bb",
+      "bbox": [
+        146,
+        247,
+        180,
+        767
+      ]
+    },
+    {
+      "id": "f020-R-c06-gaiji-18",
+      "stable_glyph_id": "g-f020R-c06-a",
+      "unit_id": "f020-R-c06",
+      "page_id": "f020-R",
+      "start": 18,
+      "end": 33,
+      "surface": "⟦g-f020R-c06-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋰",
+        "鋥"
+      ],
+      "reason": "低解析未定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f5be8363f09664ecabb15583d386c4e769524ef9fe65981e4f4c674c9052c324",
+      "bbox": [
+        200,
+        247,
+        234,
+        767
+      ]
+    },
+    {
+      "id": "f020-R-c07-gaiji-15",
+      "stable_glyph_id": "g-f020R-c07-a",
+      "unit_id": "f020-R-c07",
+      "page_id": "f020-R",
+      "start": 15,
+      "end": 30,
+      "surface": "⟦g-f020R-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鈉",
+        "鋼"
+      ],
+      "reason": "低解析未定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f5be8363f09664ecabb15583d386c4e769524ef9fe65981e4f4c674c9052c324",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f022-R-c07-gaiji-6",
+      "stable_glyph_id": "g-f022R-c07-a",
+      "unit_id": "f022-R-c07",
+      "page_id": "f022-R",
+      "start": 6,
+      "end": 21,
+      "surface": "⟦g-f022R-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "麻",
+        "痳"
+      ],
+      "reason": "低解析未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f72a4d594c4a273aba3ac6d1fd741483eb0cb0cbd10a10507814b4c5501f6bcf",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f022-L-c02-gaiji-17",
+      "stable_glyph_id": "g-f022L-c02-bone",
+      "unit_id": "f022-L-c02",
+      "page_id": "f022-L",
+      "start": 17,
+      "end": 35,
+      "surface": "⟦g-f022L-c02-bone⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "較"
+      ],
+      "reason": "低解析未定，未依現代身體部位推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a72f49a49f17fc6729573f85dbf9de5ba4f507f7f940bd34192a4fe94ba9b940",
+      "bbox": [
+        326,
+        247,
+        360,
+        767
+      ]
+    },
+    {
+      "id": "f023-L-c04-gaiji-3",
+      "stable_glyph_id": "g-f023L-c04-drug",
+      "unit_id": "f023-L-c04",
+      "page_id": "f023-L",
+      "start": 3,
+      "end": 21,
+      "surface": "⟦g-f023L-c04-drug⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鉅",
+        "鋅"
+      ],
+      "reason": "低解析細筆未定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f60c648b38845a7021f26b374f46d12d00f4dd615839d793fe9f7d2de79e510d",
+      "bbox": [
+        254,
+        247,
+        288,
+        767
+      ]
+    },
+    {
+      "id": "f023-L-c08-gaiji-20",
+      "stable_glyph_id": "g-f023L-c08-drug",
+      "unit_id": "f023-L-c08",
+      "page_id": "f023-L",
+      "start": 20,
+      "end": 38,
+      "surface": "⟦g-f023L-c08-drug⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "低解析細筆未定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f60c648b38845a7021f26b374f46d12d00f4dd615839d793fe9f7d2de79e510d",
+      "bbox": [
+        110,
+        247,
+        144,
+        767
+      ]
+    },
+    {
+      "id": "f026-L-c03-gaiji-26",
+      "stable_glyph_id": "g-f026L-c03-a",
+      "unit_id": "f026-L-c03",
+      "page_id": "f026-L",
+      "start": 26,
+      "end": 41,
+      "surface": "⟦g-f026L-c03-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "不依現代藥名推換；原像素細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "682c5a4f85e567d9a22f42d35716ae12640f5097a030beba030686ea6f76f92a",
+      "bbox": [
+        290,
+        247,
+        324,
+        767
+      ]
+    },
+    {
+      "id": "f027-R-c03-gaiji-5",
+      "stable_glyph_id": "g-f027R-c03-a",
+      "unit_id": "f027-R-c03",
+      "page_id": "f027-R",
+      "start": 5,
+      "end": 20,
+      "surface": "⟦g-f027R-c03-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "不依現代藥名推換；原像素細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "741fb661e400bfd83e0044220f222db6dcbff7bf628fd07ffddef8811f3aa294",
+      "bbox": [
+        308,
+        247,
+        342,
+        767
+      ]
+    },
+    {
+      "id": "f027-R-c05-gaiji-20",
+      "stable_glyph_id": "g-f027R-c05-a",
+      "unit_id": "f027-R-c05",
+      "page_id": "f027-R",
+      "start": 20,
+      "end": 35,
+      "surface": "⟦g-f027R-c05-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "不依現代藥名推換；原像素細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "741fb661e400bfd83e0044220f222db6dcbff7bf628fd07ffddef8811f3aa294",
+      "bbox": [
+        236,
+        247,
+        270,
+        767
+      ]
+    },
+    {
+      "id": "f027-R-c07-gaiji-11",
+      "stable_glyph_id": "g-f027R-c07-a",
+      "unit_id": "f027-R-c07",
+      "page_id": "f027-R",
+      "start": 11,
+      "end": 26,
+      "surface": "⟦g-f027R-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "不依現代藥名推換；原像素細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "741fb661e400bfd83e0044220f222db6dcbff7bf628fd07ffddef8811f3aa294",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f027-L-c10-gaiji-9",
+      "stable_glyph_id": "g-f027L-c10-a",
+      "unit_id": "f027-L-c10",
+      "page_id": "f027-L",
+      "start": 9,
+      "end": 24,
+      "surface": "⟦g-f027L-c10-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "不依現代藥名推換；原像素細筆未解",
+      "status": "reading-unresolved",
+      "source_face_sha256": "41e13a37a679b5789e130700f8fd5120c93c455c5c6264e87349fbc2a768114e",
+      "bbox": [
+        38,
+        247,
+        72,
+        767
+      ]
+    },
+    {
+      "id": "f029-R-c10-gaiji-16",
+      "stable_glyph_id": "g-f029R-c10-a",
+      "unit_id": "f029-R-c10",
+      "page_id": "f029-R",
+      "start": 16,
+      "end": 31,
+      "surface": "⟦g-f029R-c10-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "5bdd795df25f15c97656d44f1e1d471f58b67b2a8d60e35367bbf9bf5084a43d",
+      "bbox": [
+        56,
+        247,
+        90,
+        767
+      ]
+    },
+    {
+      "id": "f029-L-c06-gaiji-19",
+      "stable_glyph_id": "g-f029L-c06-a",
+      "unit_id": "f029-L-c06",
+      "page_id": "f029-L",
+      "start": 19,
+      "end": 34,
+      "surface": "⟦g-f029L-c06-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "284b9ff73660eacf713c1b6c94c61be25370c43936c671f13b99615b93f962d4",
+      "bbox": [
+        182,
+        247,
+        216,
+        767
+      ]
+    },
+    {
+      "id": "f029-L-c07-gaiji-20",
+      "stable_glyph_id": "g-f029L-c07-a",
+      "unit_id": "f029-L-c07",
+      "page_id": "f029-L",
+      "start": 20,
+      "end": 35,
+      "surface": "⟦g-f029L-c07-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "284b9ff73660eacf713c1b6c94c61be25370c43936c671f13b99615b93f962d4",
+      "bbox": [
+        146,
+        247,
+        180,
+        767
+      ]
+    },
+    {
+      "id": "f030-R-c02-gaiji-10",
+      "stable_glyph_id": "g-f030R-c02-a",
+      "unit_id": "f030-R-c02",
+      "page_id": "f030-R",
+      "start": 10,
+      "end": 25,
+      "surface": "⟦g-f030R-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "穀",
+        "粟"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "4c6c44f5615faadf1ea8b46cfa325631dca6fe48d76503010eece1f05af8c123",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f031-R-c10-gaiji-11",
+      "stable_glyph_id": "g-f031R-c10-a",
+      "unit_id": "f031-R-c10",
+      "page_id": "f031-R",
+      "start": 11,
+      "end": 26,
+      "surface": "⟦g-f031R-c10-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "467dc972d929eb397c7b466323809fe2d849e7567b9b8df2d6f4ca9e08dd664f",
+      "bbox": [
+        56,
+        247,
+        90,
+        767
+      ]
+    },
+    {
+      "id": "f031-L-c01-gaiji-0",
+      "stable_glyph_id": "g-f031L-c01-a",
+      "unit_id": "f031-L-c01",
+      "page_id": "f031-L",
+      "start": 0,
+      "end": 15,
+      "surface": "⟦g-f031L-c01-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鈑"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "71213a69ff1f970c59bb354fd6102fb59da1f7fea97aafa144c1bdaa5384f867",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f031-L-c01-gaiji-19",
+      "stable_glyph_id": "g-f031L-c01-b",
+      "unit_id": "f031-L-c01",
+      "page_id": "f031-L",
+      "start": 19,
+      "end": 34,
+      "surface": "⟦g-f031L-c01-b⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鈑"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "71213a69ff1f970c59bb354fd6102fb59da1f7fea97aafa144c1bdaa5384f867",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f031-L-c02-gaiji-21",
+      "stable_glyph_id": "g-f031L-c02-a",
+      "unit_id": "f031-L-c02",
+      "page_id": "f031-L",
+      "start": 21,
+      "end": 36,
+      "surface": "⟦g-f031L-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鈑"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "71213a69ff1f970c59bb354fd6102fb59da1f7fea97aafa144c1bdaa5384f867",
+      "bbox": [
+        326,
+        247,
+        360,
+        767
+      ]
+    },
+    {
+      "id": "f032-R-c05-gaiji-4",
+      "stable_glyph_id": "g-f032R-c05-a",
+      "unit_id": "f032-R-c05",
+      "page_id": "f032-R",
+      "start": 4,
+      "end": 19,
+      "surface": "⟦g-f032R-c05-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "bbf1c7b0aca0bfc6d933d232148d242d5f521645f2dd018c946cd51bbef13703",
+      "bbox": [
+        236,
+        247,
+        270,
+        767
+      ]
+    },
+    {
+      "id": "f032-R-c10-gaiji-1",
+      "stable_glyph_id": "g-f032R-c10-a",
+      "unit_id": "f032-R-c10",
+      "page_id": "f032-R",
+      "start": 1,
+      "end": 16,
+      "surface": "⟦g-f032R-c10-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "菴",
+        "庵"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "bbf1c7b0aca0bfc6d933d232148d242d5f521645f2dd018c946cd51bbef13703",
+      "bbox": [
+        56,
+        247,
+        90,
+        767
+      ]
+    },
+    {
+      "id": "f033-L-c01-gaiji-14",
+      "stable_glyph_id": "g-f033L-metal",
+      "unit_id": "f033-L-c01",
+      "page_id": "f033-L",
+      "start": 14,
+      "end": 29,
+      "surface": "⟦g-f033L-metal⟧",
+      "extent": 1,
+      "preferred": "鈉",
+      "candidates": [
+        "鈉",
+        "鋼"
+      ],
+      "reason": "原生窄區已回看；右內細筆仍不宜硬定，撤回低清鋼字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "4c50d92a1a4cd0c166ad3873173ccce6a9ef30363d65628014be5e4360abe09d",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f034-L-c10-gaiji-7",
+      "stable_glyph_id": "g-wine-3",
+      "unit_id": "f034-L-c10",
+      "page_id": "f034-L",
+      "start": 7,
+      "end": 17,
+      "surface": "⟦g-wine-3⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "同可見字形穩定代號；未依現代診斷名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "d9a749b5b3495e262518692f4e3d79d14ca448f028f83dfbd811590e88bb0ee3",
+      "bbox": [
+        38,
+        247,
+        72,
+        767
+      ]
+    },
+    {
+      "id": "f035-R-c04-gaiji-7",
+      "stable_glyph_id": "g-wine-3",
+      "unit_id": "f035-R-c04",
+      "page_id": "f035-R",
+      "start": 7,
+      "end": 17,
+      "surface": "⟦g-wine-3⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "同可見字形穩定代號；未依現代診斷名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "29a7279f20f1c1a3374fa26034bbc2728e53da0ea9c76444b9e2807fcf01443e",
+      "bbox": [
+        272,
+        247,
+        306,
+        767
+      ]
+    },
+    {
+      "id": "f035-R-c09-gaiji-7",
+      "stable_glyph_id": "g-wine-3",
+      "unit_id": "f035-R-c09",
+      "page_id": "f035-R",
+      "start": 7,
+      "end": 17,
+      "surface": "⟦g-wine-3⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "同可見字形穩定代號；未依現代診斷名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "29a7279f20f1c1a3374fa26034bbc2728e53da0ea9c76444b9e2807fcf01443e",
+      "bbox": [
+        92,
+        247,
+        126,
+        767
+      ]
+    },
+    {
+      "id": "f035-L-c05-gaiji-10",
+      "stable_glyph_id": "g-wine-3",
+      "unit_id": "f035-L-c05",
+      "page_id": "f035-L",
+      "start": 10,
+      "end": 20,
+      "surface": "⟦g-wine-3⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "同可見字形穩定代號；未依現代診斷名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "d26ba018c1bab3929053eecd3c8ee1e6c68d796ca5dcd3548af83c7bda474e85",
+      "bbox": [
+        218,
+        247,
+        252,
+        767
+      ]
+    },
+    {
+      "id": "f035-L-c08-gaiji-16",
+      "stable_glyph_id": "g-wine-3",
+      "unit_id": "f035-L-c08",
+      "page_id": "f035-L",
+      "start": 16,
+      "end": 26,
+      "surface": "⟦g-wine-3⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "皶",
+        "螆"
+      ],
+      "reason": "同可見字形穩定代號；未依現代診斷名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "d26ba018c1bab3929053eecd3c8ee1e6c68d796ca5dcd3548af83c7bda474e85",
+      "bbox": [
+        110,
+        247,
+        144,
+        767
+      ]
+    },
+    {
+      "id": "f036-R-c02-gaiji-7",
+      "stable_glyph_id": "g-f036R-x01",
+      "unit_id": "f036-R-c02",
+      "page_id": "f036-R",
+      "start": 7,
+      "end": 20,
+      "surface": "⟦g-f036R-x01⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "雀",
+        "苔"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a4e0226d6b3705e47a45f46e71624a3e58a8379cbdbccd014f7c75af256ca11e",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f036-R-c02-gaiji-20",
+      "stable_glyph_id": "g-f036R-x02",
+      "unit_id": "f036-R-c02",
+      "page_id": "f036-R",
+      "start": 20,
+      "end": 33,
+      "surface": "⟦g-f036R-x02⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鹼"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a4e0226d6b3705e47a45f46e71624a3e58a8379cbdbccd014f7c75af256ca11e",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f036-R-c04-gaiji-5",
+      "stable_glyph_id": "g-f036R-x01",
+      "unit_id": "f036-R-c04",
+      "page_id": "f036-R",
+      "start": 5,
+      "end": 18,
+      "surface": "⟦g-f036R-x01⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "雀",
+        "苔"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a4e0226d6b3705e47a45f46e71624a3e58a8379cbdbccd014f7c75af256ca11e",
+      "bbox": [
+        272,
+        247,
+        306,
+        767
+      ]
+    },
+    {
+      "id": "f036-R-c04-gaiji-18",
+      "stable_glyph_id": "g-f036R-x02",
+      "unit_id": "f036-R-c04",
+      "page_id": "f036-R",
+      "start": 18,
+      "end": 31,
+      "surface": "⟦g-f036R-x02⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鹼"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a4e0226d6b3705e47a45f46e71624a3e58a8379cbdbccd014f7c75af256ca11e",
+      "bbox": [
+        272,
+        247,
+        306,
+        767
+      ]
+    },
+    {
+      "id": "f037-R-c02-gaiji-8",
+      "stable_glyph_id": "g-f037R-c02-a",
+      "unit_id": "f037-R-c02",
+      "page_id": "f037-R",
+      "start": 8,
+      "end": 23,
+      "surface": "⟦g-f037R-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "噓",
+        "嚧"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "d640114824a59cff7db1ee2cecd61c4d1d7bb4941dd9ec34664498511fde11ca",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f038-R-c02-gaiji-25",
+      "stable_glyph_id": "g-f038R-c04-a",
+      "unit_id": "f038-R-c02",
+      "page_id": "f038-R",
+      "start": 25,
+      "end": 40,
+      "surface": "⟦g-f038R-c04-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "202d1017b928479304967840a925799266c8bf7e837ee5fc2baa8d6cae50a9ca",
+      "bbox": [
+        272,
+        247,
+        306,
+        767
+      ]
+    },
+    {
+      "id": "f038-R-added-n04-gaiji-0",
+      "stable_glyph_id": "g-f038R-jar",
+      "unit_id": "f038-R-added-n04",
+      "page_id": "f038-R",
+      "start": 0,
+      "end": 13,
+      "surface": "⟦g-f038R-jar⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鐏",
+        "樽",
+        "罇"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "202d1017b928479304967840a925799266c8bf7e837ee5fc2baa8d6cae50a9ca",
+      "bbox": [
+        291,
+        248,
+        310,
+        748
+      ]
+    },
+    {
+      "id": "f038-R-added-n04-gaiji-15",
+      "stable_glyph_id": "g-f038R-jar",
+      "unit_id": "f038-R-added-n04",
+      "page_id": "f038-R",
+      "start": 15,
+      "end": 28,
+      "surface": "⟦g-f038R-jar⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鐏",
+        "樽",
+        "罇"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "202d1017b928479304967840a925799266c8bf7e837ee5fc2baa8d6cae50a9ca",
+      "bbox": [
+        291,
+        248,
+        310,
+        748
+      ]
+    },
+    {
+      "id": "f038-L-c05-gaiji-11",
+      "stable_glyph_id": "g-f038L-half",
+      "unit_id": "f038-L-c05",
+      "page_id": "f038-L",
+      "start": 11,
+      "end": 25,
+      "surface": "⟦g-f038L-half⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "半",
+        "牛"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a751d939dac173822395a0b07550cda4b4f7a027af88eaa7f968e5d5f05b51a9",
+      "bbox": [
+        218,
+        247,
+        252,
+        767
+      ]
+    },
+    {
+      "id": "f038-L-c05-gaiji-31",
+      "stable_glyph_id": "g-f038L-half",
+      "unit_id": "f038-L-c05",
+      "page_id": "f038-L",
+      "start": 31,
+      "end": 45,
+      "surface": "⟦g-f038L-half⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "半",
+        "牛"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a751d939dac173822395a0b07550cda4b4f7a027af88eaa7f968e5d5f05b51a9",
+      "bbox": [
+        218,
+        247,
+        252,
+        767
+      ]
+    },
+    {
+      "id": "f038-L-c10-gaiji-18",
+      "stable_glyph_id": "g-f038L-c10-a",
+      "unit_id": "f038-L-c10",
+      "page_id": "f038-L",
+      "start": 18,
+      "end": 33,
+      "surface": "⟦g-f038L-c10-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a751d939dac173822395a0b07550cda4b4f7a027af88eaa7f968e5d5f05b51a9",
+      "bbox": [
+        38,
+        247,
+        72,
+        767
+      ]
+    },
+    {
+      "id": "f039-R-c02-gaiji-3",
+      "stable_glyph_id": "g-f039R-c02-a",
+      "unit_id": "f039-R-c02",
+      "page_id": "f039-R",
+      "start": 3,
+      "end": 18,
+      "surface": "⟦g-f039R-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鈑"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "0813b13451c6917a5f794f384a38f133306f697b3d3743345f87999b0d672121",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f042-L-c02-gaiji-13",
+      "stable_glyph_id": "g-f042L-c02-a",
+      "unit_id": "f042-L-c02",
+      "page_id": "f042-L",
+      "start": 13,
+      "end": 28,
+      "surface": "⟦g-f042L-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "殆",
+        "冶",
+        "治"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "c7945dc6594fe47adb03c4185ffead26d05dd0754cf7b313f1151a83e42b358d",
+      "bbox": [
+        326,
+        247,
+        360,
+        767
+      ]
+    },
+    {
+      "id": "f042-L-c09-gaiji-5",
+      "stable_glyph_id": "g-f042L-c09-b",
+      "unit_id": "f042-L-c09",
+      "page_id": "f042-L",
+      "start": 5,
+      "end": 20,
+      "surface": "⟦g-f042L-c09-b⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "礬",
+        "磺"
+      ],
+      "reason": "石旁密筆不足，初錄硫及獨立磺均不確定",
+      "status": "reading-unresolved",
+      "source_face_sha256": "c7945dc6594fe47adb03c4185ffead26d05dd0754cf7b313f1151a83e42b358d",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f042-L-c09-gaiji-24",
+      "stable_glyph_id": "g-f042L-c09-a",
+      "unit_id": "f042-L-c09",
+      "page_id": "f042-L",
+      "start": 24,
+      "end": 39,
+      "surface": "⟦g-f042L-c09-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "銅",
+        "鉬"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "c7945dc6594fe47adb03c4185ffead26d05dd0754cf7b313f1151a83e42b358d",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f043-R-c02-gaiji-23",
+      "stable_glyph_id": "g-f043R-c02-a",
+      "unit_id": "f043-R-c02",
+      "page_id": "f043-R",
+      "start": 23,
+      "end": 38,
+      "surface": "⟦g-f043R-c02-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "拔",
+        "髮"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "540980fc0cb71811fa5c28545964870038b9b82c08efa45eb5db447023d3f646",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f044-R-c08-gaiji-0",
+      "stable_glyph_id": "g-f044R-c08-a",
+      "unit_id": "f044-R-c08",
+      "page_id": "f044-R",
+      "start": 0,
+      "end": 15,
+      "surface": "⟦g-f044R-c08-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "擦",
+        "麻"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "ca19f847c86eb4861fc30cc739787f6199c7b5485530d5e1cc415e05c1b3086c",
+      "bbox": [
+        128,
+        247,
+        162,
+        767
+      ]
+    },
+    {
+      "id": "f047-L-c04-gaiji-23",
+      "stable_glyph_id": "g-f047L-c04-metal",
+      "unit_id": "f047-L-c04",
+      "page_id": "f047-L",
+      "start": 23,
+      "end": 42,
+      "surface": "⟦g-f047L-c04-metal⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鎳",
+        "鏐"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "411b9225748c69dbcfd05a6521eb203a376820015d7e2711602ebb39df757eee",
+      "bbox": [
+        254,
+        247,
+        288,
+        767
+      ]
+    },
+    {
+      "id": "f049-R-c07-gaiji-8",
+      "stable_glyph_id": "g-kuan-zhui",
+      "unit_id": "f049-R-c07",
+      "page_id": "f049-R",
+      "start": 8,
+      "end": 21,
+      "surface": "⟦g-kuan-zhui⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "欵",
+        "軟"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "73d37c7cbdf445066d9ddd88a5601d4ddae988aa8e0251a9270a9d68551cd81a",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f049-L-c03-gaiji-12",
+      "stable_glyph_id": "g-kuan-zhui",
+      "unit_id": "f049-L-c03",
+      "page_id": "f049-L",
+      "start": 12,
+      "end": 25,
+      "surface": "⟦g-kuan-zhui⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "欵",
+        "軟"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f2300e9eb6792af1a88d75d38f4398a6c805607c78e1d15817311a990158101e",
+      "bbox": [
+        290,
+        247,
+        324,
+        767
+      ]
+    },
+    {
+      "id": "f049-L-c04-gaiji-14",
+      "stable_glyph_id": "g-f049L-c03-a",
+      "unit_id": "f049-L-c04",
+      "page_id": "f049-L",
+      "start": 14,
+      "end": 29,
+      "surface": "⟦g-f049L-c03-a⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鐵",
+        "撥"
+      ],
+      "reason": "密筆不清，不以常用藥名補字",
+      "status": "reading-unresolved",
+      "source_face_sha256": "f2300e9eb6792af1a88d75d38f4398a6c805607c78e1d15817311a990158101e",
+      "bbox": [
+        254,
+        247,
+        288,
+        767
+      ]
+    },
+    {
+      "id": "f050-R-c02-gaiji-16",
+      "stable_glyph_id": "g-f050R-c02",
+      "unit_id": "f050-R-c02",
+      "page_id": "f050-R",
+      "start": 16,
+      "end": 29,
+      "surface": "⟦g-f050R-c02⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "於",
+        "次"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "c107e825058227048c0ca8b59b48f32a0a8af5dabc7a26808bb05f4b46690291",
+      "bbox": [
+        344,
+        247,
+        378,
+        767
+      ]
+    },
+    {
+      "id": "f051-L-c01-gaiji-0",
+      "stable_glyph_id": "g-f051L-c01",
+      "unit_id": "f051-L-c01",
+      "page_id": "f051-L",
+      "start": 0,
+      "end": 13,
+      "surface": "⟦g-f051L-c01⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "覺",
+        "昏"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "21e0c8862dec01978f92a639f898e7d6f8a41f7017283e47cfd245f307423726",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f052-R-c07-gaiji-18",
+      "stable_glyph_id": "g-f052R-c07",
+      "unit_id": "f052-R-c07",
+      "page_id": "f052-R",
+      "start": 18,
+      "end": 31,
+      "surface": "⟦g-f052R-c07⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "寮",
+        "窠"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "0ac438650af314587c2233bed68ebd8d8d2e423e900687c4b3e1f66de750628d",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f052-R-c10-gaiji-5",
+      "stable_glyph_id": "g-f052R-c10",
+      "unit_id": "f052-R-c10",
+      "page_id": "f052-R",
+      "start": 5,
+      "end": 18,
+      "surface": "⟦g-f052R-c10⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "楷",
+        "檸"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "0ac438650af314587c2233bed68ebd8d8d2e423e900687c4b3e1f66de750628d",
+      "bbox": [
+        56,
+        247,
+        90,
+        767
+      ]
+    },
+    {
+      "id": "f053-L-c08-gaiji-5",
+      "stable_glyph_id": "g-f053L-c08",
+      "unit_id": "f053-L-c08",
+      "page_id": "f053-L",
+      "start": 5,
+      "end": 18,
+      "surface": "⟦g-f053L-c08⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "緹",
+        "鋅"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "ec2a6c75780c629832a411f1dc14f8f8d3451ff792ad61f528437641a8f6788d",
+      "bbox": [
+        110,
+        247,
+        144,
+        767
+      ]
+    },
+    {
+      "id": "f054-L-c01-gaiji-6",
+      "stable_glyph_id": "g-f054L-c01",
+      "unit_id": "f054-L-c01",
+      "page_id": "f054-L",
+      "start": 6,
+      "end": 19,
+      "surface": "⟦g-f054L-c01⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "輿",
+        "銳"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a3803a43c52137fb673aa14bb6e20f191c2d9ea532660eb1a19303204c053120",
+      "bbox": [
+        362,
+        247,
+        396,
+        767
+      ]
+    },
+    {
+      "id": "f054-L-c09-gaiji-7",
+      "stable_glyph_id": "g-mu-nic",
+      "unit_id": "f054-L-c09",
+      "page_id": "f054-L",
+      "start": 7,
+      "end": 17,
+      "surface": "⟦g-mu-nic⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "楷",
+        "橘"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a3803a43c52137fb673aa14bb6e20f191c2d9ea532660eb1a19303204c053120",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f054-L-c09-gaiji-23",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f054-L-c09",
+      "page_id": "f054-L",
+      "start": 23,
+      "end": 37,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "a3803a43c52137fb673aa14bb6e20f191c2d9ea532660eb1a19303204c053120",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f055-R-c08-gaiji-13",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f055-R-c08",
+      "page_id": "f055-R",
+      "start": 13,
+      "end": 27,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "00eb38658653c5098bd16242f1671e851823b562b9bbf795c3600f2f7a826f25",
+      "bbox": [
+        128,
+        247,
+        162,
+        767
+      ]
+    },
+    {
+      "id": "f055-L-c09-gaiji-12",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f055-L-c09",
+      "page_id": "f055-L",
+      "start": 12,
+      "end": 26,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "469d1ba0adead0ddc33ff37a54ba97d9342af705bd93027f679cb7ce270172c3",
+      "bbox": [
+        74,
+        247,
+        108,
+        767
+      ]
+    },
+    {
+      "id": "f056-R-c01-gaiji-11",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f056-R-c01",
+      "page_id": "f056-R",
+      "start": 11,
+      "end": 25,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "5090e3fc9d09ab14b343a88aac06d56e42cd1b042a679b7c4a0effaae1e18251",
+      "bbox": [
+        380,
+        247,
+        414,
+        767
+      ]
+    },
+    {
+      "id": "f056-R-c03-gaiji-7",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f056-R-c03",
+      "page_id": "f056-R",
+      "start": 7,
+      "end": 21,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "5090e3fc9d09ab14b343a88aac06d56e42cd1b042a679b7c4a0effaae1e18251",
+      "bbox": [
+        308,
+        247,
+        342,
+        767
+      ]
+    },
+    {
+      "id": "f056-R-c07-gaiji-6",
+      "stable_glyph_id": "g-metal-yang",
+      "unit_id": "f056-R-c07",
+      "page_id": "f056-R",
+      "start": 6,
+      "end": 20,
+      "surface": "⟦g-metal-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "鋅",
+        "緹"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "5090e3fc9d09ab14b343a88aac06d56e42cd1b042a679b7c4a0effaae1e18251",
+      "bbox": [
+        164,
+        247,
+        198,
+        767
+      ]
+    },
+    {
+      "id": "f057-R-c06-gaiji-6",
+      "stable_glyph_id": "g-f057R-yang",
+      "unit_id": "f057-R-c06",
+      "page_id": "f057-R",
+      "start": 6,
+      "end": 20,
+      "surface": "⟦g-f057R-yang⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "銻",
+        "砒"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "033555c67b845e8d5c36b2e2b170dac669ba00d8e81892c03d3b9ef23256a3fb",
+      "bbox": [
+        200,
+        247,
+        234,
+        767
+      ]
+    },
+    {
+      "id": "f062-R-cell-r09-cn_name-gaiji-0",
+      "stable_glyph_id": "g-kuan-zhui",
+      "unit_id": "f062-R-cell-r09-cn_name",
+      "page_id": "f062-R",
+      "start": 0,
+      "end": 13,
+      "surface": "⟦g-kuan-zhui⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "欵",
+        "軟"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "7fbbc3e827962456fca858d06b917a4b20f49aefd73b973d54901cc2c4247f66",
+      "bbox": [
+        58,
+        547,
+        221,
+        581
+      ]
+    },
+    {
+      "id": "f063-R-cell-r06-cn_name-gaiji-0",
+      "stable_glyph_id": "g-f063R-moles",
+      "unit_id": "f063-R-cell-r06-cn_name",
+      "page_id": "f063-R",
+      "start": 0,
+      "end": 15,
+      "surface": "⟦g-f063R-moles⟧",
+      "extent": 1,
+      "preferred": null,
+      "candidates": [
+        "痣",
+        "瘤"
+      ],
+      "reason": "原像素細筆未解，不依現代詞彙推換",
+      "status": "reading-unresolved",
+      "source_face_sha256": "70111f5b1ca5ee0ebffafb084d1abc2c42fc5ac575d488c4d95d7077f46e1767",
+      "bbox": [
+        58,
+        393,
+        221,
+        427
+      ]
+    }
+  ]
+}

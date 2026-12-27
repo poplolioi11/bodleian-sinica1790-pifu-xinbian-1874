@@ -1,0 +1,23 @@
+{
+  "version": "0.2.2",
+  "faces": 117,
+  "units": 2215,
+  "codepoints_including_tokens": 31388,
+  "current_uncertainty_records": 253,
+  "gaiji_occurrences": 86,
+  "anchor_records": 255,
+  "changed_or_representation_records": 2281,
+  "remote_publication": "pending",
+  "targeted_changes": "errata.json",
+  "targeted_changed_codepoints": 22,
+  "targeted_change_events": 21,
+  "supplement_change_events": 18,
+  "supplement_changed_codepoints": 19,
+  "new_change_events": 3,
+  "supplement_retained_locations": 12,
+  "supplement_pending_locations": 7,
+  "table_cells": 661,
+  "csv_grid_cells": 660,
+  "additional_ditto_marks": 1,
+  "corrected_table_cells": 3
+}
